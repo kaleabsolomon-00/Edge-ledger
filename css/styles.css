@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital@0;1&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Open Sans', sans-serif;
+}
+body {
+    background-color: #f4f6f8;
+    color: #333;
+    line-height: 1.6;
+}
+ul{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+    color:#333;
+}
+h1,h2{
+    font-weight: 300;
+    line-height: 1.2;
+}
+
+p {
+    margin: 10px 0;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* navbar */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #333;
+    position: fixed;
+    width: 100%;
+    top: 0; 
+    color: #fff;
+    height: 70px;
+    opacity: 0.8;
+    padding: 0 30px;
+}
+
+.navbar a {
+    color: #fff;
+    margin-left: 20px;
+    font-size: 16px;
+    padding: 0 10px;
+}
+
+.navbar a:hover {
+    border-bottom: #28a745 2px solid;    
+    border-right: #28a745 2px solid;
+}
+.navbar ul {
+    display: flex;
+    align-items: center;
+}
